@@ -1,0 +1,12 @@
+{
+  "name": "gopi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Gopi Naga Prasad with 3D interactive skill graph.",
+  "private": true,
+  "scripts": {
+    "start": "live-server --port=4173 --entry-file=index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
